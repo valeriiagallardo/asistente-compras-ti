@@ -1,0 +1,106 @@
+texto,intencion
+hola buenos dias,saludo
+hola que tal,saludo
+buenas tardes compras ti,saludo
+hola me ayudas,saludo
+buenas noches,saludo
+que tal buen dia,saludo
+hola asistente,saludo
+saludos equipo de compras,saludo
+buen dia necesito ayuda,saludo
+hey hola,saludo
+hola como estas,saludo
+buenas,saludo
+qué onda hola,saludo
+hola necesito apoyo con compras,saludo
+buenos días asistente,saludo
+estatus de mi po de bobinas,estado_pedido
+ya se aprobo mi requisicion de jacks,estado_pedido
+en que estado esta la orden de compra 4521,estado_pedido
+revisar estatus de mi po panduit,estado_pedido
+como va mi pedido de patch panels,estado_pedido
+ya facturaron la oc 7788,estado_pedido
+seguimiento a la orden 3301,estado_pedido
+mi requisición sigue pendiente de aprobación,estado_pedido
+en que etapa va la po de charolas,estado_pedido
+quiero saber el status de mi orden,estado_pedido
+ya recibieron mi pedido en almacen,estado_pedido
+consulta de estatus de po 5520,estado_pedido
+la orden de compra ya fue liberada,estado_pedido
+mi pedido de commscope ya salio,estado_pedido
+estado de la requisicion de cable,estado_pedido
+cuando llega el cableado utp,fecha_entrega
+fecha de entrega de las charolas,fecha_entrega
+cual es el sla de entrega para commscope,fecha_entrega
+para cuando esta programada la entrega de mi oc,fecha_entrega
+cuantos dias tarda en llegar el patch panel,fecha_entrega
+tiempo de entrega de las bobinas,fecha_entrega
+que dia llegan los jacks,fecha_entrega
+cuanto tiempo tarda la escalerilla,fecha_entrega
+fecha estimada de llegada del material,fecha_entrega
+en cuantos dias habiles entregan panduit,fecha_entrega
+cuando me entregan la soporteria,fecha_entrega
+plazo de entrega de charofil,fecha_entrega
+para cuando tienen el cable cat6,fecha_entrega
+la entrega llega esta semana,fecha_entrega
+cuál es el tiempo de llegada del rack,fecha_entrega
+cotizar patch cords,solicitud_cotizacion
+precio del cable cat 6 panduit,solicitud_cotizacion
+necesito cotizacion de charolas charofil,solicitud_cotizacion
+cuanto cuesta una bobina utp cat 6a,solicitud_cotizacion
+quiero una cotizacion de jacks,solicitud_cotizacion
+me pasas precio de patch panel de 24 puertos,solicitud_cotizacion
+solicito presupuesto de escalerilla,solicitud_cotizacion
+costo de 10 bobinas commscope,solicitud_cotizacion
+cotiza soporteria para el site,solicitud_cotizacion
+cuánto vale el rack de 42u,solicitud_cotizacion
+necesito precios de cable utp,solicitud_cotizacion
+pedir cotización a sertres,solicitud_cotizacion
+precio unitario del jack cat6,solicitud_cotizacion
+cotizacion urgente de canalizacion,solicitud_cotizacion
+quiero comprar patch cords cuanto cuestan,solicitud_cotizacion
+que tipo de cable es este,identificar_equipo
+identificar este accesorio de red,identificar_equipo
+revisa este patch panel en la foto,identificar_equipo
+que componente de cableado aparece en la imagen,identificar_equipo
+que es esto de la foto,identificar_equipo
+te mando una imagen dime que equipo es,identificar_equipo
+reconoce el material de la fotografia,identificar_equipo
+analiza esta imagen,identificar_equipo
+que pieza es la de la imagen,identificar_equipo
+clasifica este equipo por foto,identificar_equipo
+mira la foto y dime que es,identificar_equipo
+identifica el hardware de la imagen,identificar_equipo
+esta charola de la foto que tipo es,identificar_equipo
+revisar imagen,identificar_equipo
+subo foto del material para identificarlo,identificar_equipo
+gracias hasta luego,despedida
+muchas gracias por la ayuda,despedida
+adios buen dia,despedida
+listo gracias,despedida
+eso es todo gracias,despedida
+nos vemos,despedida
+hasta mañana,despedida
+bye gracias,despedida
+perfecto gracias adios,despedida
+ya quedo muchas gracias,despedida
+me despido,despedida
+gracias por todo hasta pronto,despedida
+excelente gracias nos vemos,despedida
+chao,despedida
+terminamos gracias,despedida
+quiero un taco,fuera_de_dominio
+quiero una pizza,fuera_de_dominio
+me das un taco de pastor,fuera_de_dominio
+que hay de comer hoy,fuera_de_dominio
+como esta el clima,fuera_de_dominio
+va a llover mañana,fuera_de_dominio
+quien gano el partido,fuera_de_dominio
+cuentame un chiste,fuera_de_dominio
+recomiendame una pelicula,fuera_de_dominio
+que hora es,fuera_de_dominio
+pon musica,fuera_de_dominio
+cuál es la capital de francia,fuera_de_dominio
+quiero un cafe,fuera_de_dominio
+donde puedo comer cerca,fuera_de_dominio
+ayudame con mi tarea de matematicas,fuera_de_dominio

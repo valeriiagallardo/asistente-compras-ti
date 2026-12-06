@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-06T15:57:05",
+  "metricas_nlp": {
+    "accuracy": 0.9259,
+    "precision_weighted": 0.9407,
+    "recall_weighted": 0.9259,
+    "f1_weighted": 0.9237,
+    "cv5_accuracy_media": 0.8667,
+    "cv5_accuracy_std": 0.0356,
+    "n_frases": 105,
+    "n_prueba": 27
+  },
+  "metricas_cv": {
+    "accuracy": 1.0,
+    "precision_weighted": 1.0,
+    "recall_weighted": 1.0,
+    "f1_weighted": 1.0,
+    "n_imagenes": 120,
+    "n_prueba": 30
+  }
+}
