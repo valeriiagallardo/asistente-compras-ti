@@ -1,0 +1,14 @@
+# Dependencias del proyecto (Compras TI)
+tensorflow-cpu==2.20.0
+scikit-learn
+nltk
+numpy
+pandas
+pillow
+matplotlib
+seaborn
+joblib
+flask
+requests
+streamlit
+pytest
